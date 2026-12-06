@@ -11,13 +11,17 @@
            fetch="https://github.com/yaap"
            revision="refs/heads/seventeen" />
 
+  <remote  name="croms-vili"
+           fetch="https://github.com/croms-vili"
+           revision="refs/heads/seventeen" />
+
   <!-- General -->
   <project path="art" name="art" remote="yaap" />
   <project path="bootable/deprecated-ota" name="bootable_deprecated-ota" remote="yaap" />
   <project path="bootable/recovery" name="bootable_recovery" remote="yaap" />
   <project path="bionic" name="bionic" remote="yaap" />
   <project path="development" name="development" remote="yaap" />
-  <project path="manifest" name="manifest" remote="yaap" />
+  <project path="manifest" name="manifest" remote="croms-vili" />
 
   <!-- Build -->
   <project path="build/make" name="build_make" remote="yaap" >
@@ -85,7 +89,7 @@
 
   <!-- Frameworks -->
   <project path="frameworks/av" name="frameworks_av" remote="yaap" />
-  <project path="frameworks/base" name="frameworks_base" remote="yaap" />
+  <project path="frameworks/base" name="frameworks_base" remote="croms-vili" />
   <project path="frameworks/libs/systemui" name="frameworks_libs_systemui" remote="yaap" />
   <project path="frameworks/minikin" name="frameworks_minikin" remote="yaap" />
   <project path="frameworks/native" name="frameworks_native" remote="yaap" />
@@ -117,7 +121,7 @@
   <project path="hardware/qcom-caf/sm8650/media" name="hardware_qcom-caf_sm8650_media" remote="yaap" />
   <project path="hardware/qcom-caf/wlan" name="hardware_qcom-caf_wlan" remote="yaap" />
   <project path="hardware/qcom-caf/thermal" name="hardware_qcom-caf_thermal" remote="yaap" />
-  <project path="hardware/qcom-caf/common" remote="yaap" name="hardware_qcom-caf_common" >
+  <project path="hardware/qcom-caf/common" remote="croms-vili" name="hardware_qcom-caf_common" >
     <!-- add guards for CAF repositories -->
     <linkfile src="os_pickup_sepolicy_vndr.mk" dest="device/qcom/sepolicy_vndr/SEPolicy.mk" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/msm8953/Android.bp" />
@@ -267,7 +271,7 @@
   <project path="vendor/google/gms" name="yaosp/vendor_google_gms" remote="gitlab" revision="seventeen" clone-depth="1" />
   <project path="vendor/google/pixel" name="yaosp/vendor_google_pixel" remote="gitlab" revision="seventeen" clone-depth="1" />
   <project path="vendor/microg" name="vendor_microg" remote="yaap" />
-  <project path="vendor/themes" name="vendor_themes" remote="yaap" />
+  <project path="vendor/themes" name="vendor_themes" remote="croms-vili" />
   <project path="vendor/yaap" name="vendor_yaap" remote="yaap" />
   <project path="vendor/yaap/apps" name="vendor_yaap_apps" remote="yaap" clone-depth="1" />
 
